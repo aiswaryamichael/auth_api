@@ -1,0 +1,9 @@
+.env
+**/.env
+auth_api/.env
+db.sqlite3
+__pycache__/
+.venv/
+venv/
+.idea/
+*.pyc
